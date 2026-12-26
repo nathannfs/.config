@@ -45,3 +45,7 @@ cp nathannfs-config/fish/functions/cc-*.fish ~/.config/fish/functions/
 Then change `base` and `projetos` at the top of [`cc-up.fish`](fish/functions/cc-up.fish) to your own folders. The commands print their messages in Portuguese.
 
 Keys and tokens live in a file that Git ignores (`fish/conf.d/secrets.fish`), and fish loads it on its own.
+
+## License
+
+[MIT](LICENSE).
